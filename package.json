@@ -1,0 +1,13 @@
+{
+  "name": "staking-rewards-vault",
+  "version": "1.0.0",
+  "description": "Algorithmic token staking reward architecture configuration",
+  "main": "index.js",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.2"
+  }
+}
